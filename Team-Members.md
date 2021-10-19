@@ -6,9 +6,9 @@
 
 ### 박소민 
 * Role : Team Member
-* Position : Full Stack (Back-End -> Front-End)
-* Stack : `Node.js`, `Mysql`, `Sequelize`, `Express`, `Axios`, `Styled-components`, `React`, `React-hooks`
-* Works : UI디자인, User Endpoint 구현, Front-End Assist
+* Position : Front-End
+* Stack : 
+* Works : UI디자인
 
 <img src = "https://user-images.githubusercontent.com/82765407/133204916-bd1c3735-a798-423e-bcca-421d5e83664d.png" width="300px">
 <a href="https://github.com/iysh321"><img src = "https://img.shields.io/badge/iysh321-black?style=for-the-badge&logo=GitHub&logoColor=white"></a>
@@ -16,8 +16,8 @@
 ### 정인용 
 * Role : Team Member
 * Position : Back-End
-* Stack : `Node.js`, `Mysql`, `Sequelize`, `Express`, `AWS`
-* Works : Endpoint 구현 (전체적으로 담당), 배포 (https 구현)
+* Stack : 
+* Works : 
 
 <img src = "https://user-images.githubusercontent.com/82765407/133204790-650f764c-ba17-4a79-b7d9-436f29b10e54.png" width="300px">
 <a href="https://github.com/choigicheol"><img src = "https://img.shields.io/badge/g__c0916-black?style=for-the-badge&logo=GitHub&logoColor=white"></a>
@@ -25,8 +25,8 @@
 ### 최기철 
 * Role : Team Member
 * Position : Front-End
-* Stack : `Axios`, `Styled-components`, `React`, `React-hooks`
-* Works : 메인 페이지, 회원가입
+* Stack : 
+* Works : 
 
 <img src = "https://user-images.githubusercontent.com/82765407/133204932-ebec87d5-7694-4a8e-a423-233a62d037df.png" width="200px">
  <a href="https://github.com/suzyhwang"><img src = "https://img.shields.io/badge/suzyhwang-black?style=for-the-badge&logo=GitHub&logoColor=white"></a>
@@ -34,7 +34,7 @@
 ### 황소영 
 
 * Role : Team Leader
-* Position : Front-End
-* Stack : `Axios`, `Styled-components`, `React`, `React-hooks`
-* Works : 마이 페이지, 로그인
+* Position : Full Stack (Back-End -> Front-End)
+* Stack :
+* Works : 
 
