@@ -63,3 +63,7 @@
 * 예외적으로 css 스타일을 입히는 Task의 경우 위와 같은 브랜치 Numbering Rule을 적용하지 않는다.
 * dev branch는 늘 최신 상태로 유지한다고 생각하자.
 * master branch에서는 배포 준비를 위해 console.log나 사용하지 않은 변수 등 불필요한 코드들을 모두 제거한 상태여야 한다.
+
+### npm, node 버전 통일
+* node -v: 14.18.1 
+* npm -v: 7.24.0
