@@ -1,1 +1,1 @@
-# [🐳  API](https://3221.gitbook.io/yeollin-jib/)
+# [🐳  API문서 링크](https://3221.gitbook.io/yeollin-jib/)
