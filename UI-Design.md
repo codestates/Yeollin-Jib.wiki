@@ -1,5 +1,5 @@
 <details>
-    <summary>웹 디자인</summary>
+   <summary>웹 디자인</summary>
 <h2>로그인</h2>
 
 ![image](https://user-images.githubusercontent.com/82765407/138096571-177223a7-4b4c-4bd0-9d42-d5409b97034a.png)
@@ -53,6 +53,93 @@
 <h2>마이페이지 - 채팅방 서비스를 준비중일 때</h2>
 
 ![image](https://user-images.githubusercontent.com/82765407/138096893-352832d0-2100-41c3-b913-3d2976840605.png)
+
+
+
+</details>
+
+<details>
+    <summary>모바일 디자인</summary>
+<h2>로그인 사이드바</h2>
+
+<Img src="https://user-images.githubusercontent.com/82765407/138099445-263bcd0e-1857-4679-a180-8f766295a826.png" width="40%" height="10%">
+<h2>로그인</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138099546-74690ad1-f397-484d-9201-c1f5bc15e947.png" width="40%" height="10%">
+<h2>회원가입</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138099691-23c3068a-ca12-4479-bf89-8cd4b7385f94.png" width="40%" height="10%">
+<h2>메인페이지 - 카테고리 닫힘</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138101035-2f3a5914-d211-4a5f-95a4-916dd97383e0.png" width="40%" height="10%">
+
+<h2>메인페이지 - 카테고리 열림</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138101035-2f3a5914-d211-4a5f-95a4-916dd97383e0.png" width="40%" height="10%">
+
+<h2>메인페이지 - 검색 결과가 없을 때</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138101004-ea8cb9d8-37ef-4614-8f3b-003489ec98c9.png" width="40%" height="10%">
+
+<h2>메인페이지 - 상세 게시물</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100978-64a2ae9e-5d8c-4e74-8d63-df549193c313.png" width="40%" height="10%">
+
+<h2>메인페이지 - 게시글 작성</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100946-148587dc-1cd8-4148-8a81-297d5976fa37.png" width="40%" height="10%">
+
+<h2>마이페이지 사이드바</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138099727-ff503273-90c5-4b57-a4b7-0c56350c2b59.png" width="40%" height="10%">
+<h2>마이페이지 - 내가 쓴 게시글</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138099802-09ce0fc0-2ef3-4998-a46f-44c9b1833f8e.png" width="40%" height="10%">
+<h2>마이페이지 - 내가 쓴 댓글</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138099890-a7ff4b35-6534-4e50-af17-059ae78cf3c6.png" width="40%" height="10%">
+<h2>마이페이지 - 내가 찜한 게시글</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100253-01d09641-6076-4ff2-a7e6-3907ebb56bdd.png" width="40%" height="10%">
+<h2>마이페이지 - 채팅방</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100236-1892196f-d798-414f-9a09-79977e515a61.png" width="40%" height="10%">
+<h2>마이페이지 - 채팅방 내부</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100086-058448e6-029b-48b7-93ef-ed2cd866af12.png" width="40%" height="10%">
+<h2>마이페이지 - 내가 쓴 게시글이 없을 때</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100391-f2fcb07f-cb58-49a1-9964-5ece29cc03f3.png" width="40%" height="10%">
+<h2>마이페이지 - 내가 쓴 댓글이 없을 때</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100488-befe8343-41ea-458e-957f-ff5bf3a6523d.png" width="40%" height="10%">
+<h2>마이페이지 - 내가 찜한 게시글이 없을 때</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100546-b81fa6a6-c5e3-445e-8a36-d6f376259a4c.png" width="40%" height="10%">
+<h2>마이페이지 - 진행중인 채팅이 없을 때</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100609-69ea15fe-e25f-466b-89fa-685ff3699df6.png" width="40%" height="10%">
+<h2>마이페이지 - 채팅방 서비스를 준비중일 때</h2>
+
+
+<Img src="https://user-images.githubusercontent.com/82765407/138100651-42245f0e-5fbe-4811-9043-ab8da56b81a3.png" width="40%" height="10%">
 
 
 
