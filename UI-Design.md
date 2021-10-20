@@ -74,12 +74,12 @@
 <h2>메인페이지 - 카테고리 닫힘</h2>
 
 
-<Img src="https://user-images.githubusercontent.com/82765407/138101035-2f3a5914-d211-4a5f-95a4-916dd97383e0.png" width="40%" height="10%">
+<Img src="https://user-images.githubusercontent.com/82765407/138103022-e671235c-0999-4a7e-8685-de50f6a59bb8.png" width="40%" height="10%">
 
 <h2>메인페이지 - 카테고리 열림</h2>
 
 
-<Img src="https://user-images.githubusercontent.com/82765407/138101035-2f3a5914-d211-4a5f-95a4-916dd97383e0.png" width="40%" height="10%">
+<Img src="https://user-images.githubusercontent.com/82765407/138103662-a1d7cf5d-ccd8-434b-949b-0f020642f577.png" width="40%" height="10%">
 
 <h2>메인페이지 - 검색 결과가 없을 때</h2>
 
