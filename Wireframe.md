@@ -1,7 +1,7 @@
 ## 로그인
 ![image](https://user-images.githubusercontent.com/82765407/138095778-1ce89d55-05f7-4542-86af-bd066c750268.png)
 ## 회원가입
-![image](https://user-images.githubusercontent.com/82765407/138095813-d0e7bba6-e2bf-4006-a3ac-e5954e33c2a8.png)
+![image](https://user-images.githubusercontent.com/82765407/138115507-5792f112-80cf-4eca-91e7-260dd6ddfe50.png)
 ## 메인 페이지
 ![image](https://user-images.githubusercontent.com/82765407/138095843-f9ca5951-222b-400b-9096-ab900b902ef1.png)
 ## 게시물 상세내용
