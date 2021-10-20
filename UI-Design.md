@@ -1,3 +1,9 @@
+## 로고 디자인
+
+<Img src="https://user-images.githubusercontent.com/82765407/138103956-9974b72c-8ea8-4dfc-b0ca-ac0bbf3adecd.png" width="40%" height="10%">
+
+#### 웹 디자인과 모바일 디자인이 궁금하시다면, 아래 문구를 클릭해주세요.
+
 <details>
    <summary>웹 디자인</summary>
 <h2>로그인</h2>
