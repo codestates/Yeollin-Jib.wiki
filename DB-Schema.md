@@ -1,1 +1,1 @@
-.
+[🐬   DB schema 링크](https://dbdiagram.io/d/60fa52a9b7279e41233755ad)
