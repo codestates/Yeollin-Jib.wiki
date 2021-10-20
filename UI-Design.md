@@ -28,7 +28,7 @@
 ![image](https://user-images.githubusercontent.com/82765407/138097027-ffef4100-4df9-44f5-b72e-2b3b1a1d1806.png)
 <h2>메인페이지 - 게시글 작성</h2>
 
-![image](https://user-images.githubusercontent.com/82765407/138097431-c8203345-ff27-4858-9de1-c87fb4af9c20.png)
+![image](https://user-images.githubusercontent.com/82765407/138105390-66e96e4b-2759-4ce8-94cc-c6ab43d45d57.png)
 <h2>마이페이지 - 내가 쓴 게시글</h2>
 
 ![image](https://user-images.githubusercontent.com/82765407/138096647-d3a8c801-0789-4173-9c50-2a5300c5dae0.png)
