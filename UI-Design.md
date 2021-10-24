@@ -29,6 +29,15 @@
 <h2>메인페이지 - 게시글 작성</h2>
 
 ![image](https://user-images.githubusercontent.com/82765407/138105390-66e96e4b-2759-4ce8-94cc-c6ab43d45d57.png)
+<h2>마이페이지 - 프로필 수정</h2>
+
+![image](https://user-images.githubusercontent.com/82765407/138606053-419d089c-0f25-431e-85df-488aed1de52a.png)
+
+<h2>마이페이지 - 비밀번호 변경 모달</h2>
+
+![image](https://user-images.githubusercontent.com/82765407/138606137-83bf7ba2-92ed-4c05-9aa4-6007ec2b8be2.png)
+
+
 <h2>마이페이지 - 내가 쓴 게시글</h2>
 
 ![image](https://user-images.githubusercontent.com/82765407/138096647-d3a8c801-0789-4173-9c50-2a5300c5dae0.png)
