@@ -6,6 +6,9 @@
 
 <details>
    <summary>웹 디자인</summary>
+<h2>랜딩페이지</h2>
+
+![메인페이지](https://user-images.githubusercontent.com/82765407/138606359-bb4b301b-23e5-4d13-937d-6bd8e2a720de.png)
 <h2>로그인</h2>
 
 ![image](https://user-images.githubusercontent.com/82765407/138096571-177223a7-4b4c-4bd0-9d42-d5409b97034a.png)
@@ -75,6 +78,9 @@
 
 <details>
     <summary>모바일 디자인</summary>
+<h2>랜딩페이지</h2>
+
+<Img src="https://user-images.githubusercontent.com/82765407/138606363-fa4cf76f-67c3-47f3-a0d6-3bee681754fe.png" width="40%" height="10%">
 <h2>로그인 사이드바</h2>
 
 <Img src="https://user-images.githubusercontent.com/82765407/138099445-263bcd0e-1857-4679-a180-8f766295a826.png" width="40%" height="10%">
