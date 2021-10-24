@@ -115,6 +115,15 @@
 
 
 <Img src="https://user-images.githubusercontent.com/82765407/138099727-ff503273-90c5-4b57-a4b7-0c56350c2b59.png" width="40%" height="10%">
+
+<h2>마이페이지 - 프로필 수정</h2>
+
+<Img src="https://user-images.githubusercontent.com/82765407/138606163-fae7879f-bcf3-4e37-aa66-a4b43f7c5a7e.png" width="40%" height="10%">
+
+<h2>마이페이지 - 비밀번호 변경 모달</h2>
+
+<Img src="https://user-images.githubusercontent.com/82765407/138606252-7ce4c6ee-204a-4aa3-8f97-32e112aade60.png" width="40%" height="10%">
+
 <h2>마이페이지 - 내가 쓴 게시글</h2>
 
 
