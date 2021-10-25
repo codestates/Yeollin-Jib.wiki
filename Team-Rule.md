@@ -48,7 +48,8 @@
 * merge 전 꼭 전체 팀원에게 알린 후 merge 한다.
 * 9시 회의 때 리뷰 후 같이 Merge 한다.
 * Merge 할 시 커밋 메세지와 같게 작성
-* [Client] 넣지 않는다.
+* PR 메시지와 같게 Merge 제목 및 내용 통일 
+  - 예시: [Client][Mypage][Favorite] 내가 찜한 게시글 구현 완료 - 제목, 내용 동일
 
 ### 충돌 발생 시 규칙
 * fix conflict 로 커밋메시지와 PR 메시지를 작성해 merge 한다.
