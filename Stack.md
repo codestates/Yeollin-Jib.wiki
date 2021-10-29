@@ -13,5 +13,4 @@
 ![image](https://user-images.githubusercontent.com/82765407/139317870-dc047f72-624e-46c7-934b-4bc188df6a72.png)
 ![image](https://user-images.githubusercontent.com/82765407/139317882-29228819-812f-4f37-9c6f-4dfd8b8afaec.png)
 ![image](https://user-images.githubusercontent.com/82765407/139317907-d0392cd8-3afa-45e3-84e6-f42c37ad93e2.png)
-
- Sequlize
+![image](https://user-images.githubusercontent.com/82765407/139381512-c963487c-df95-4f29-97ad-e57de3cc3cf9.png)
