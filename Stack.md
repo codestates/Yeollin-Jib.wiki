@@ -1,4 +1,4 @@
-## Front-End
+### Front-End
 
 ![image](https://user-images.githubusercontent.com/82765407/139317714-149efc6f-f3d9-4761-8175-28e6611dfbe7.png) 
 ![image](https://user-images.githubusercontent.com/82765407/139317583-3eb8cc93-e512-49e2-b7a4-650ea6cdaf89.png)
@@ -6,7 +6,7 @@
 ![image](https://user-images.githubusercontent.com/82765407/139317541-ed688db9-7ed6-4313-9de7-ac947fc76061.png)
 ![image](https://user-images.githubusercontent.com/82765407/139317660-75b542d0-ed3d-4f16-bc7f-880a89fad2c6.png)
 
-## Back-End
+### Back-End
 
 ![image](https://user-images.githubusercontent.com/82765407/139317714-149efc6f-f3d9-4761-8175-28e6611dfbe7.png)
 ![image](https://user-images.githubusercontent.com/82765407/139317853-508026f7-a12a-40fc-943f-9b072906e945.png)
