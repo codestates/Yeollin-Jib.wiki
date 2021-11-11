@@ -8,7 +8,7 @@
 * Role : Team Member
 * Position : Front-End
 * Stack : `TypeScript`, `Axios`, `Styled-components`, `React`, `React-hooks`, `Redux-toolkit`
-* Works : UI디자인, 로그인, 회원가입, 마이페이지(회원 정보 수정, 내가 쓴 게시글, 내가 쓴 댓글, 내가 찜한 게시글), 소셜 로그인 구현, 모바일 햄버거바, 
+* Works : UI디자인, 로그인, 회원가입, 모바일 햄버거바, 마이페이지(회원 정보 수정, 내가 쓴 게시글, 내가 쓴 댓글, 내가 찜한 게시글), 소셜 로그인 구현
 
 <img src = "https://user-images.githubusercontent.com/82765407/133204916-bd1c3735-a798-423e-bcca-421d5e83664d.png" width="300px">
 <a href="https://github.com/iysh321"><img src = "https://img.shields.io/badge/iysh321-black?style=for-the-badge&logo=GitHub&logoColor=white"></a>
