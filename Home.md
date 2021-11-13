@@ -19,6 +19,7 @@
 처분하기 어려운 짐들은 새로운 장소로 떠나기 전에 `열린집`과 함께하세요!
 
 
-***
+##
+    
 
 ![image](https://user-images.githubusercontent.com/82765407/141644813-669dd748-1d48-4ae6-b8c8-fc3b96703388.png)
