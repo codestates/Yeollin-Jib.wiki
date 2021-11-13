@@ -17,3 +17,4 @@
 
 ## Final
 * [Final Web View](https://yeollin-jib.site)
+* [Notion Document](https://www.notion.so/13-Codemon-Yeollin-Jip-59f71deb5a7c41308592c2a3d0510010)
