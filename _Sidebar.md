@@ -11,7 +11,7 @@
 * [Project Goals](https://github.com/codestates/Yeollin-Jib/wiki/Project-Goals)
 * [Flow Chart](https://github.com/codestates/Yeollin-Jib/wiki/Flow-Chart)
 * [DB Schema](https://github.com/codestates/Yeollin-Jib/wiki/DB-Schema)
-* [API Document](https://github.com/codestates/Yeollin-Jib/wiki/API)
+* [API Document](https://github.com/codestates/Yeollin-Jib/wiki/API-Document)
 * [Wireframe](https://github.com/codestates/Yeollin-Jib/wiki/Wireframe)
 * [UI Design](https://github.com/codestates/Yeollin-Jib/wiki/UI-Design)
 
